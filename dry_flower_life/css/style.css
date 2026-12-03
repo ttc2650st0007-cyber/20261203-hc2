@@ -1,0 +1,59 @@
+@charset "utf-8";
+
+/* ページ共通 */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  font-family: sans-serif;
+  color: #707070;
+}
+
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  opacity: .7;
+}
+
+/* ヘッダー */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 35px 20px;
+}
+
+header .logo {
+  max-width: 190px;
+  line-height: 0;
+}
+
+header .logo a {
+  display: block;
+}
+
+header .navi {
+  display: flex;
+  align-items: center;
+}
+
+header .navi li {
+  font-size: 14px;
+  margin-left: 40px;
+}
